@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Xác Thực Bảo Mật VIP V79 & Nhận Code 58K Độc Quyền</title>
+    
+    <!-- Fonts sang trọng, hiện đại -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --gold-bright: #FFF7D6;
+            --gold-main: #F5B82E;
+            --gold-deep: #B87314;
+            --gold-dark: #6E4104;
+            --crimson: #B8001F;
+            --crimson-dark: #4A000C;
+            --bg-obsidian: #050508;
+            --emerald: #00E676;
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            margin: 0;
+            min-height: 100vh;
+            overflow-x: hidden;
+            background-color: var(--bg-obsidian);
+            color: #fff;
+            user-select: none;
+        }
+
+        /* ================= MÀN HÌNH BẢO MẬT VIP ================= */
+        #securityPhase {
+            position: fixed;
+            inset: 0;
+            background: radial-gradient(circle at 50% 35%, #162238 0%, #050811 100%);
+            z-index: 9999;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            transition: opacity 0.6s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.6s;
+        }
+
+        .cyber-grid {
+            position: absolute;
+            inset: 0;
+            background-image: 
+                linear-gradient(rgba(0, 230, 118, 0.04) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 230, 118, 0.04) 1px, transparent 1px);
+            background-size: 36px 36px;
+            mask-image: radial-gradient(circle at center, black 30%, transparent 80%);
+            pointer-events: none;
+        }
+
+        .security-card {
+            background: rgba(14, 21, 38, 0.78);
+            border: 1px solid rgba(0, 230, 118, 0.28);
+            box-shadow: 0 30px 70px rgba(0, 0, 0, 0.85), inset 0 0 30px rgba(0, 230, 118, 0.06);
+            padding: 36px 24px;
+            border-radius: 28px;
+            text-align: center;
+            width: 88%;
+            max-width: 390px;
+            position: relative;
+            z-index: 10;
+            backdrop-filter: blur(20px);
+        }
+
+        .shield-wrapper {
+            position: relative;
+            width: 96px;
+            height: 96px;
+            margin: 0 auto 22px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .shield-ring {
+            position: absolute;
+            inset: 0;
+            border-radius: 50%;
+            border: 2px dashed rgba(0, 230, 118, 0.55);
+            animation: spinSlow 8s linear infinite;
+        }
+
+        .shield-icon {
+            width: 76px;
+            height: 76px;
+            background: radial-gradient(circle, rgba(0, 230, 118, 0.25) 0%, rgba(0, 230, 118, 0.05) 100%);
+            border: 1px solid rgba(0, 230, 118, 0.45);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 35px rgba(0, 230, 118, 0.35);
+        }
+
+        .security-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(0, 230, 118, 0.12);
+            border: 1px solid rgba(0, 230, 118, 0.35);
+            color: var(--emerald);
+            font-size: 11px;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 99px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        .security-card h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 22px;
+            font-weight: 800;
+            margin: 0 0 8px;
+            color: #fff;
+            letter-spacing: 0.5px;
+        }
+
+        .security-card p {
+            font-size: 13.5px;
+            color: #94A3B8;
+            margin: 0 0 24px;
+            line-height: 1.5;
+        }
+
+        .progress-track {
+            width: 100%;
+            height: 6px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 99px;
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+
+        .progress-fill {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, #00B05A, #00E676, #A7F3D0);
+            border-radius: 99px;
+            transition: width 1s linear;
+            box-shadow: 0 0 12px rgba(0, 230, 118, 0.8);
+        }
+
+        .btn-loading {
+            background: linear-gradient(135deg, #00B05A 0%, #00E676 100%);
+            border: none;
+            color: #031B0E;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 14px;
+            font-weight: 800;
+            padding: 15px 0;
+            width: 100%;
+            border-radius: 16px;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            box-shadow: 0 10px 25px rgba(0, 230, 118, 0.35);
+            transition: all 0.3s ease;
+        }
+
+        /* ================= GIAO DIỆN CHÍNH VIP LẤP LÁNH ================= */
+        #mainPhase {
+            opacity: 0;
+            visibility: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 24px 14px 44px;
+            position: relative;
+            background: 
+                radial-gradient(circle at 50% 0%, rgba(255, 223, 100, 0.25) 0%, transparent 55%),
+                radial-gradient(circle at 85% 85%, rgba(184, 0, 31, 0.25) 0%, transparent 50%),
+                radial-gradient(circle at 15% 80%, rgba(245, 184, 46, 0.2) 0%, transparent 50%),
+                linear-gradient(180deg, #09080D 0%, #140E1A 50%, #060509 100%);
+            transition: opacity 0.8s ease, visibility 0.8s;
+        }
+
+        /* Tia sáng sân khấu */
+        .spotlight {
+            position: fixed;
+            top: -15%;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 150%;
+            height: 65vh;
+            background: conic-gradient(from 160deg at 50% 0%, transparent 0deg, rgba(255, 235, 150, 0.13) 18deg, transparent 36deg);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        /* Lớp bụi vàng & sao lấp lánh tăng cường */
+        .sparkle-layer {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 2;
+            overflow: hidden;
+        }
+
+        .sparkle-star {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: #FFF7D6;
+            border-radius: 50%;
+            box-shadow: 0 0 8px #FFF7D6, 0 0 16px #F5B82E, 0 0 24px #FF9900;
+            animation: twinkleStar var(--dur, 2.5s) ease-in-out infinite;
+            animation-delay: var(--delay, 0s);
+            opacity: 0;
+        }
+
+        .sparkle-star::before, .sparkle-star::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            background: #FFF7D6;
+            transform: translate(-50%, -50%);
+        }
+
+        .sparkle-star::before {
+            width: 14px;
+            height: 1.5px;
+        }
+
+        .sparkle-star::after {
+            width: 1.5px;
+            height: 14px;
+        }
+
+        @keyframes twinkleStar {
+            0%, 100% { opacity: 0; transform: scale(0.4) rotate(0deg); }
+            50% { opacity: 1; transform: scale(1.2) rotate(45deg); }
+        }
+
+        /* Khung chính Glassmorphism sang trọng */
+        .main-container {
+            background: linear-gradient(165deg, rgba(32, 26, 44, 0.88) 0%, rgba(12, 10, 18, 0.94) 100%);
+            padding: 24px 18px 28px;
+            border-radius: 32px;
+            border: 1.5px solid rgba(255, 235, 150, 0.55);
+            box-shadow: 
+                0 25px 75px rgba(0, 0, 0, 0.95),
+                0 0 50px rgba(245, 184, 46, 0.25),
+                inset 0 1px 2px rgba(255, 247, 214, 0.55);
+            max-width: 420px;
+            width: 100%;
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            backdrop-filter: blur(22px);
+        }
+
+        /* Nhãn VIP V79 trên cùng */
+        .vip-ribbon {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: linear-gradient(90deg, rgba(184, 115, 20, 0.3), rgba(255, 223, 100, 0.4), rgba(184, 115, 20, 0.3));
+            border: 1px solid rgba(255, 243, 184, 0.65);
+            padding: 5px 16px;
+            border-radius: 99px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            color: var(--gold-bright);
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            box-shadow: 0 4px 18px rgba(245, 184, 46, 0.3);
+        }
+
+        /* Tiêu đề hiệu ứng vàng kim 3D lấp lánh */
+        h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 36px;
+            line-height: 1.1;
+            margin: 0 0 6px;
+            font-weight: 900;
+            letter-spacing: 1px;
+            background: linear-gradient(180deg, #FFFFFF 0%, #FFF7D6 28%, #F5B82E 62%, #B87314 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.95)) drop-shadow(0 0 18px rgba(245, 184, 46, 0.35));
+            text-transform: uppercase;
+        }
+
+        .subtitle {
+            color: #E2E8F0;
+            font-size: 13.5px;
+            margin-bottom: 16px;
+            font-weight: 500;
+        }
+
+        .subtitle span {
+            color: var(--gold-main);
+            font-weight: 700;
+        }
+
+        /* Thanh thông tin nhanh */
+        .status-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(245, 184, 46, 0.32);
+            border-radius: 14px;
+            padding: 8px 14px;
+            margin-bottom: 20px;
+            font-size: 12px;
+        }
+
+        .status-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            color: #CBD5E1;
+        }
+
+        .status-item strong {
+            color: var(--gold-bright);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+        }
+
+        .dot-live {
+            width: 8px;
+            height: 8px;
+            background: var(--emerald);
+            border-radius: 50%;
+            box-shadow: 0 0 8px var(--emerald);
+            animation: blink 1.2s infinite;
+        }
+
+        /* ================= VÒNG QUAY LUXURY CASINO ================= */
+        .wheel-stage {
+            position: relative;
+            width: 328px;
+            height: 328px;
+            margin: 0 auto 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Hào quang vàng rực sau vòng quay */
+        .wheel-aura {
+            position: absolute;
+            inset: -16px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255, 223, 100, 0.5) 0%, rgba(245, 184, 46, 0.25) 48%, transparent 72%);
+            filter: blur(12px);
+            animation: pulseAura 2s ease-in-out infinite alternate;
+            z-index: 0;
+        }
+
+        /* Kim chỉ vàng khối 3D */
+        .wheel-pointer {
+            position: absolute;
+            top: -18px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 44px;
+            height: 54px;
+            z-index: 35;
+            filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.95)) drop-shadow(0 0 10px rgba(255, 223, 100, 0.6));
+            animation: pointerBounce 1.8s ease-in-out infinite;
+        }
+
+        /* Vành kim loại vàng đính đèn LED */
+        .wheel-bezel {
+            position: absolute;
+            inset: 0;
+            border-radius: 50%;
+            background: conic-gradient(
+                from 0deg,
+                #B87314, #FFF7D6, #F5B82E, #6E4104,
+                #F5B82E, #FFF7D6, #B87314, #FFF7D6, #F5B82E
+            );
+            box-shadow: 
+                0 12px 35px rgba(0, 0, 0, 0.95),
+                0 0 25px rgba(245, 184, 46, 0.45),
+                inset 0 0 10px rgba(255, 255, 255, 0.9);
+            z-index: 2;
+        }
+
+        /* Vòng bóng đèn LED quanh vành */
+        .wheel-leds {
+            position: absolute;
+            inset: 4px;
+            border-radius: 50%;
+            z-index: 3;
+            pointer-events: none;
+        }
+
+        .led-bulb {
+            position: absolute;
+            top: 4px;
+            left: 50%;
+            width: 7px;
+            height: 7px;
+            margin-left: -3.5px;
+            border-radius: 50%;
+            transform-origin: 3.5px 156px;
+            background: #FFF7D6;
+            box-shadow: 0 0 8px #FFF7D6, 0 0 16px #F5B82E;
+        }
+
+        .led-bulb:nth-child(odd) {
+            animation: ledFlashOdd 0.8s infinite alternate;
+        }
+
+        .led-bulb:nth-child(even) {
+            animation: ledFlashEven 0.8s infinite alternate;
+        }
+
+        /* Lớp ảnh người mẫu trung tâm (lấy từ file model.png cùng thư mục) */
+        .wheel-static-bg {
+            position: absolute;
+            inset: 15px;
+            border-radius: 50%;
+            background-image: url('model.png'), radial-gradient(circle at 50% 25%, #3B0D1D 0%, #0A0610 100%);
+            background-repeat: no-repeat, no-repeat;
+            background-position: center bottom, center center;
+            background-size: contain, cover;
+            filter: contrast(1.08) saturate(1.12);
+            z-index: 4;
+            box-shadow: inset 0 0 25px rgba(0, 0, 0, 0.85);
+            overflow: hidden;
+        }
+
+        /* Lớp các múi thưởng xoay (trong suốt để tôn ảnh người mẫu) */
+        .wheel-inner {
+            position: absolute;
+            inset: 15px;
+            border-radius: 50%;
+            z-index: 6;
+            transition: transform 7.2s cubic-bezier(0.08, 0.82, 0.18, 1);
+            background: conic-gradient(
+                from -30deg,
+                rgba(184, 0, 31, 0.36) 0deg 60deg,
+                rgba(15, 14, 22, 0.38) 60deg 120deg,
+                rgba(184, 0, 31, 0.36) 120deg 180deg,
+                rgba(15, 14, 22, 0.38) 180deg 240deg,
+                rgba(184, 0, 31, 0.36) 240deg 300deg,
+                rgba(15, 14, 22, 0.38) 300deg 360deg
+            );
+            border: 2px solid rgba(255, 243, 184, 0.75);
+            box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.65);
+        }
+
+        /* Nan hoa vàng phân cách các ô */
+        .spoke {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            width: 2px;
+            height: 50%;
+            background: linear-gradient(180deg, rgba(255, 247, 214, 0.95), rgba(245, 184, 46, 0.15));
+            transform-origin: bottom center;
+        }
+
+        /* Số thưởng trên vòng quay (Chỉ 58K và 276K) */
+        .wheel-text-container {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+        }
+
+        .text-slice {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            padding-top: 18px;
+        }
+
+        .prize-tag {
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #FFF7D6;
+            margin-bottom: 1px;
+            text-shadow: 0 2px 4px #000;
+        }
+
+        .prize-val {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-size: 25px;
+            letter-spacing: 0.5px;
+            line-height: 1;
+            animation: pulsePrize 1.2s infinite alternate ease-in-out;
+        }
+
+        /* 58K - Vàng Hoàng Kim */
+        .prize-gold {
+            background: linear-gradient(180deg, #FFFFFF 15%, #FFF7D6 50%, #F5B82E 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            font-size: 27px;
+            filter: drop-shadow(0 0 12px rgba(245, 184, 46, 1)) drop-shadow(0 2px 3px #000);
+        }
+
+        /* 276K - Xanh Ngọc Lục Bảo rực rỡ */
+        .prize-vip {
+            background: linear-gradient(180deg, #FFFFFF 15%, #A7F3D0 50%, #00E676 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            font-size: 26px;
+            filter: drop-shadow(0 0 12px rgba(0, 230, 118, 0.95)) drop-shadow(0 2px 3px #000);
+        }
+
+        .slice-1 { transform: rotate(0deg); }
+        .slice-2 { transform: rotate(60deg); }
+        .slice-3 { transform: rotate(120deg); }
+        .slice-4 { transform: rotate(180deg); }
+        .slice-5 { transform: rotate(240deg); }
+        .slice-6 { transform: rotate(300deg); }
+
+        /* Nút QUAY NGAY trung tâm dạng đồng xu hoàng kim 3D */
+        .wheel-btn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 84px;
+            height: 84px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 35% 30%, #FFFFFF 0%, #FFF7D6 25%, #F5B82E 58%, #9C5A08 100%);
+            border: 3px solid #FFF7D6;
+            z-index: 25;
+            box-shadow: 
+                0 8px 25px rgba(0, 0, 0, 0.95),
+                0 0 28px rgba(245, 184, 46, 1),
+                inset 0 2px 6px rgba(255, 255, 255, 0.95);
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-size: 14px;
+            color: #2B1300;
+            line-height: 1.15;
+            text-shadow: 0 1px 0 rgba(255, 255, 255, 0.7);
+            animation: pulseCenterBtn 1.4s infinite ease-in-out;
+            overflow: hidden;
+        }
+
+        .wheel-btn::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -60%;
+            width: 45%;
+            height: 200%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.85), transparent);
+            transform: rotate(25deg);
+            animation: sheenSweep 2.4s infinite;
+        }
+
+        .wheel-btn:active {
+            transform: translate(-50%, -50%) scale(0.92) !important;
+        }
+
+        /* ================= KHUNG CTA ĐĂNG KÝ NGAY V79 ================= */
+        .register-wrapper {
+            position: relative;
+            border-radius: 20px;
+            padding: 2.5px;
+            background: linear-gradient(90deg, #B87314, #FFF7D6, #FF2A55, #FFF7D6, #B87314);
+            background-size: 300% 300%;
+            animation: borderFlow 3s linear infinite;
+            box-shadow: 0 12px 35px rgba(184, 0, 31, 0.55), 0 0 25px rgba(245, 184, 46, 0.45);
+        }
+
+        .register-btn-box {
+            position: relative;
+            display: block;
+            text-decoration: none;
+            background: linear-gradient(135deg, #A3001B 0%, #630010 55%, #3D000A 100%);
+            border-radius: 18px;
+            padding: 14px 14px;
+            text-align: center;
+            overflow: hidden;
+            transition: transform 0.25s ease;
+        }
+
+        .register-btn-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 60%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 247, 214, 0.4), transparent);
+            transform: skewX(-20deg);
+            animation: sheenSweep 2.6s infinite;
+        }
+
+        .register-btn-box:hover {
+            transform: translateY(-2px);
+        }
+
+        .reg-tag {
+            background: rgba(10, 8, 12, 0.88);
+            color: var(--gold-bright);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            padding: 4px 14px;
+            border-radius: 99px;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            border: 1px solid rgba(255, 243, 184, 0.7);
+            margin-bottom: 6px;
+            font-size: 10.5px;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+        }
+
+        .reg-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 23px;
+            font-weight: 900;
+            color: #FFFFFF;
+            text-transform: uppercase;
+            text-shadow: 0 3px 8px rgba(0, 0, 0, 0.85);
+            letter-spacing: 1px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .reg-sub {
+            font-size: 11.5px;
+            color: #FDE68A;
+            margin-top: 3px;
+            font-weight: 500;
+            opacity: 0.95;
+        }
+
+        /* ================= POP-UP CHÚC MỪNG VIP ================= */
+        .success-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(4, 3, 8, 0.88);
+            backdrop-filter: blur(10px);
+            z-index: 10000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: 0.35s ease;
+            padding: 16px;
+        }
+
+        .success-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .success-box {
+            background: linear-gradient(165deg, #241C2E 0%, #100C16 100%);
+            padding: 34px 24px 28px;
+            border-radius: 28px;
+            text-align: center;
+            border: 2px solid var(--gold-main);
+            box-shadow: 0 0 75px rgba(245, 184, 46, 0.55), inset 0 0 25px rgba(245, 184, 46, 0.2);
+            transform: scale(0.75) translateY(20px);
+            transition: 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            width: 100%;
+            max-width: 350px;
+            position: relative;
+        }
+
+        .success-overlay.active .success-box {
+            transform: scale(1) translateY(0);
+        }
+
+        .trophy-badge {
+            width: 68px;
+            height: 68px;
+            margin: -56px auto 14px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #FFF7D6, #F5B82E, #B87314);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            box-shadow: 0 8px 25px rgba(245, 184, 46, 0.7);
+            border: 3px solid #1A1423;
+        }
+
+        .success-box h2 {
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(180deg, #FFFFFF 0%, #FFF7D6 40%, #F5B82E 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            font-size: 28px;
+            margin: 0 0 10px;
+            font-weight: 900;
+            letter-spacing: 0.5px;
+        }
+
+        .success-box p {
+            font-size: 14.5px;
+            color: #E2E8F0;
+            margin: 0 0 16px;
+            line-height: 1.5;
+        }
+
+        .reward-ticket {
+            background: rgba(245, 184, 46, 0.14);
+            border: 1.5px dashed var(--gold-main);
+            border-radius: 16px;
+            padding: 12px;
+            margin-bottom: 18px;
+        }
+
+        .reward-ticket .amount {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 30px;
+            font-weight: 900;
+            color: var(--gold-bright);
+            text-shadow: 0 0 18px rgba(245, 184, 46, 0.85);
+        }
+
+        .reward-ticket .code-note {
+            font-size: 11.5px;
+            color: #CBD5E1;
+            margin-top: 2px;
+        }
+
+        .popup-cta {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            border-radius: 14px;
+            background: linear-gradient(90deg, #F5B82E, #FFF7D6, #F5B82E);
+            color: #1F0F00;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-size: 15px;
+            text-decoration: none;
+            text-transform: uppercase;
+            box-shadow: 0 8px 25px rgba(245, 184, 46, 0.55);
+            margin-bottom: 12px;
+        }
+
+        .loading-dots {
+            font-size: 12px;
+            color: #94A3B8;
+        }
+
+        /* ================= THÔNG BÁO TRÚNG THƯỞNG NỔI (TOAST) ================= */
+        .toast-container {
+            position: fixed;
+            bottom: 16px;
+            left: 16px;
+            z-index: 100;
+            pointer-events: none;
+        }
+
+        .toast {
+            background: linear-gradient(90deg, rgba(20, 17, 28, 0.95), rgba(35, 27, 45, 0.92));
+            border-left: 3.5px solid var(--gold-main);
+            border-top: 1px solid rgba(245, 184, 46, 0.35);
+            border-right: 1px solid rgba(245, 184, 46, 0.25);
+            border-bottom: 1px solid rgba(245, 184, 46, 0.25);
+            color: #F8FAFC;
+            padding: 10px 14px;
+            border-radius: 12px;
+            font-size: 12.5px;
+            margin-top: 8px;
+            opacity: 0;
+            transform: translateX(-30px);
+            transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.65);
+            backdrop-filter: blur(10px);
+        }
+
+        .toast.show {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .toast-avatar {
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #F5B82E, #B87314);
+            color: #1A0E00;
+            font-weight: 800;
+            font-size: 11px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .toast span {
+            color: var(--gold-bright);
+            font-weight: 700;
+        }
+
+        /* Canvas pháo giấy chúc mừng */
+        #confettiCanvas {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 10001;
+        }
+
+        /* KEYFRAMES */
+        @keyframes spinSlow { 100% { transform: rotate(360deg); } }
+        @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+        @keyframes pulseAura { 0% { opacity: 0.7; transform: scale(0.98); } 100% { opacity: 1; transform: scale(1.04); } }
+        @keyframes pointerBounce { 0%, 100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(4px); } }
+        @keyframes ledFlashOdd { 0% { opacity: 0.35; transform: scale(0.85); } 100% { opacity: 1; transform: scale(1.2); } }
+        @keyframes ledFlashEven { 0% { opacity: 1; transform: scale(1.2); } 100% { opacity: 0.35; transform: scale(0.85); } }
+        @keyframes pulsePrize { 0% { transform: scale(0.97); } 100% { transform: scale(1.07); } }
+        @keyframes pulseCenterBtn { 0%, 100% { transform: translate(-50%, -50%) scale(1); } 50% { transform: translate(-50%, -50%) scale(1.07); } }
+        @keyframes sheenSweep { 0% { left: -100%; } 45%, 100% { left: 160%; } }
+        @keyframes borderFlow { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+    </style>
+</head>
+<body>
+    <!-- MÀN HÌNH 1: XÁC THỰC BẢO MẬT -->
+    <div id="securityPhase">
+        <div class="cyber-grid"></div>
+        <div class="security-card">
+            <div class="security-badge">● SSL 256-BIT ENCRYPTED</div>
+            <div class="shield-wrapper">
+                <div class="shield-ring"></div>
+                <div class="shield-icon">
+                    <svg width="38" height="42" viewBox="0 0 24 24" fill="none" stroke="#00E676" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        <polyline points="9 12 11 14 15 10"></polyline>
+                    </svg>
+                </div>
+            </div>
+            <h2>KẾT NỐI VIP AN TOÀN</h2>
+            <p>Đang khởi tạo đường truyền tốc độ cao & xác thực quyền nhận Code tân thủ V79...</p>
+            <div class="progress-track">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <button class="btn-loading" id="connectBtn">ĐANG KẾT NỐI... (1S)</button>
+        </div>
+    </div>
+
+    <!-- MÀN HÌNH 2: GIAO DIỆN QUAY THƯỞNG VIP -->
+    <div id="mainPhase">
+        <div class="spotlight"></div>
+        <div class="sparkle-layer" id="sparkleLayer"></div>
+
+        <div class="main-container">
+            <div class="vip-ribbon">👑 ĐẶC QUYỀN HỘI VIÊN MỚI V79 👑</div>
+            <h1>QUAY LÀ TRÚNG</h1>
+            <div class="subtitle">Cơ hội duy nhất nhận ngay <span>Code Tân Thủ VIP</span></div>
+
+            <div class="status-bar">
+                <div class="status-item">
+                    <span class="dot-live"></span>
+                    <span>Lượt quay: <strong id="spinCount">1 Lượt</strong></span>
+                </div>
+                <div class="status-item">
+                    <span>Tỷ lệ trúng: <strong>100%</strong></span>
+                </div>
+            </div>
+
+            <!-- VÒNG QUAY MAY MẮN -->
+            <div class="wheel-stage">
+                <div class="wheel-aura"></div>
+
+                <!-- Kim chỉ vàng khối 3D -->
+                <div class="wheel-pointer">
+                    <svg viewBox="0 0 80 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="ptrGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#FFF7D6"/>
+                                <stop offset="45%" stop-color="#F5B82E"/>
+                                <stop offset="100%" stop-color="#9C5A08"/>
+                            </linearGradient>
+                            <linearGradient id="ptrRuby" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" stop-color="#FF2A55"/>
+                                <stop offset="100%" stop-color="#8A0018"/>
+                            </linearGradient>
+                        </defs>
+                        <path d="M40 96 L8 22 Q40 4 72 22 Z" fill="url(#ptrGold)" stroke="#FFF3B8" stroke-width="3"/>
+                        <path d="M40 82 L18 28 Q40 15 62 28 Z" fill="url(#ptrRuby)"/>
+                        <circle cx="40" cy="28" r="8" fill="url(#ptrGold)" stroke="#FFF" stroke-width="2"/>
+                    </svg>
+                </div>
+
+                <!-- Vành ngoài kim loại + LED -->
+                <div class="wheel-bezel"></div>
+                <div class="wheel-leds" id="wheelLeds"></div>
+
+                <!-- Ảnh người mẫu nền -->
+                <div class="wheel-static-bg" id="wheelBgImage"></div>
+
+                <!-- Đĩa quay phần thưởng (Chỉ 58K & 276K) -->
+                <div class="wheel-inner" id="rouletteWheel">
+                    <div class="spoke" style="transform: translateX(-50%) rotate(30deg);"></div>
+                    <div class="spoke" style="transform: translateX(-50%) rotate(90deg);"></div>
+                    <div class="spoke" style="transform: translateX(-50%) rotate(150deg);"></div>
+                    <div class="spoke" style="transform: translateX(-50%) rotate(210deg);"></div>
+                    <div class="spoke" style="transform: translateX(-50%) rotate(270deg);"></div>
+                    <div class="spoke" style="transform: translateX(-50%) rotate(330deg);"></div>
+
+                    <div class="wheel-text-container">
+                        <div class="text-slice slice-1">
+                            <span class="prize-tag">CODE VIP</span>
+                            <span class="prize-val prize-gold">58K</span>
+                        </div>
+                        <div class="text-slice slice-2">
+                            <span class="prize-tag">THƯỞNG LỚN</span>
+                            <span class="prize-val prize-vip">276K</span>
+                        </div>
+                        <div class="text-slice slice-3">
+                            <span class="prize-tag">CODE VIP</span>
+                            <span class="prize-val prize-gold">58K</span>
+                        </div>
+                        <div class="text-slice slice-4">
+                            <span class="prize-tag">THƯỞNG LỚN</span>
+                            <span class="prize-val prize-vip">276K</span>
+                        </div>
+                        <div class="text-slice slice-5">
+                            <span class="prize-tag">CODE VIP</span>
+                            <span class="prize-val prize-gold">58K</span>
+                        </div>
+                        <div class="text-slice slice-6">
+                            <span class="prize-tag">THƯỞNG LỚN</span>
+                            <span class="prize-val prize-vip">276K</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Nút bấm trung tâm -->
+                <div class="wheel-btn" id="spinBtn" title="Bấm để quay thưởng">
+                    QUAY<br>NGAY
+                </div>
+            </div>
+
+            <!-- NÚT ĐĂNG KÝ NGAY V79 -->
+            <div class="register-wrapper">
+                <a href="https://www.ttv79.com/" class="register-btn-box">
+                    <div class="reg-tag">✦ LINK TỔNG ĐỘC QUYỀN V79 ✦</div>
+                    <div class="reg-title">ĐĂNG KÝ NGAY ➔</div>
+                    <div class="reg-sub">Kích hoạt tài khoản & nhận thưởng tự động 24/7</div>
+                </a>
+            </div>
+        </div>
+
+        <div class="toast-container" id="toastBox"></div>
+    </div>
+
+    <!-- POP-UP CHÚC MỪNG TRÚNG THƯỞNG -->
+    <div class="success-overlay" id="successPopup">
+        <div class="success-box">
+            <div class="trophy-badge">👑</div>
+            <h2>CHÚC MỪNG BẠN!</h2>
+            <p>Quá xuất sắc! Bạn đã quay trúng gói quà chào mừng hội viên mới V79:</p>
+            <div class="reward-ticket">
+                <div class="amount">58.000 VNĐ</div>
+                <div class="code-note">Mã ưu đãi đã được giữ chỗ trong 05:00 phút</div>
+            </div>
+            <a href="https://www.ttv79.com/" class="popup-cta">NHẬN THƯỞNG NGAY</a>
+            <div class="loading-dots">Tự động chuyển hướng tới cổng đăng ký...</div>
+        </div>
+    </div>
+
+    <canvas id="confettiCanvas"></canvas>
+
+    <script>
+        // 1. Tạo hiệu ứng sao lấp lánh khắp màn hình
+        const sparkleLayer = document.getElementById('sparkleLayer');
+        for (let i = 0; i < 38; i++) {
+            const star = document.createElement('div');
+            star.className = 'sparkle-star';
+            star.style.left = `${Math.random() * 100}%`;
+            star.style.top = `${Math.random() * 100}%`;
+            star.style.setProperty('--dur', `${(Math.random() * 2.2 + 1.5).toFixed(2)}s`);
+            star.style.setProperty('--delay', `${(Math.random() * 3).toFixed(2)}s`);
+            const scale = (Math.random() * 0.7 + 0.5).toFixed(2);
+            star.style.transform = `scale(${scale})`;
+            sparkleLayer.appendChild(star);
+        }
+
+        // 2. Tạo 24 bóng đèn LED quanh vành vòng quay
+        const ledsContainer = document.getElementById('wheelLeds');
+        const totalLeds = 24;
+        for (let i = 0; i < totalLeds; i++) {
+            const bulb = document.createElement('div');
+            bulb.className = 'led-bulb';
+            bulb.style.transform = `rotate(${(360 / totalLeds) * i}deg)`;
+            ledsContainer.appendChild(bulb);
+        }
+
+        // 3. Màn hình xác thực bảo mật 1 giây
+        let countdown = 1;
+        const btnConnect = document.getElementById('connectBtn');
+        const progressFill = document.getElementById('progressFill');
+        const securityPhase = document.getElementById('securityPhase');
+        const mainPhase = document.getElementById('mainPhase');
+
+        setTimeout(() => { progressFill.style.width = '100%'; }, 50);
+
+        const timer = setInterval(() => {
+            countdown--;
+            if (countdown > 0) {
+                btnConnect.innerText = `ĐANG KẾT NỐI... (${countdown}S)`;
+            } else {
+                clearInterval(timer);
+                btnConnect.innerText = "✓ XÁC THỰC THÀNH CÔNG";
+                btnConnect.style.background = "linear-gradient(135deg, #F5B82E, #FFF7D6)";
+                btnConnect.style.color = "#2B1300";
+                setTimeout(() => {
+                    securityPhase.style.opacity = '0';
+                    securityPhase.style.visibility = 'hidden';
+                    mainPhase.style.visibility = 'visible';
+                    mainPhase.style.opacity = '1';
+                }, 320);
+            }
+        }, 1000);
+
+        // 4. Hiệu ứng pháo giấy vàng chúc mừng
+        function launchGoldConfetti() {
+            const canvas = document.getElementById('confettiCanvas');
+            const ctx = canvas.getContext('2d');
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+
+            const colors = ['#FFF7D6', '#F5B82E', '#FF2A55', '#00E676', '#FFFFFF'];
+            const pieces = Array.from({ length: 100 }, () => ({
+                x: Math.random() * canvas.width,
+                y: Math.random() * canvas.height - canvas.height,
+                w: Math.random() * 9 + 5,
+                h: Math.random() * 5 + 4,
+                color: colors[Math.floor(Math.random() * colors.length)],
+                vy: Math.random() * 3.5 + 2.5,
+                vx: Math.random() * 2 - 1,
+                rot: Math.random() * 360,
+                vRot: Math.random() * 8 - 4
+            }));
+
+            let frame = 0;
+            function animate() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                pieces.forEach(p => {
+                    p.y += p.vy;
+                    p.x += p.vx;
+                    p.rot += p.vRot;
+                    ctx.save();
+                    ctx.translate(p.x, p.y);
+                    ctx.rotate((p.rot * Math.PI) / 180);
+                    ctx.fillStyle = p.color;
+                    ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+                    ctx.restore();
+                });
+                frame++;
+                if (frame < 180) requestAnimationFrame(animate);
+            }
+            animate();
+        }
+
+        // 5. Logic Vòng Quay (dừng chính xác ô 58K)
+        const spinBtn = document.getElementById('spinBtn');
+        const wheel = document.getElementById('rouletteWheel');
+        const popup = document.getElementById('successPopup');
+        const spinCount = document.getElementById('spinCount');
+        let isSpinning = false;
+
+        spinBtn.addEventListener('click', () => {
+            if (isSpinning) return;
+            isSpinning = true;
+            spinCount.innerText = '0 Lượt';
+            spinBtn.innerHTML = 'ĐANG<br>QUAY';
+
+            const targetDegree = 1800; // Dừng chuẩn xác ô 58K
+            wheel.style.transform = `rotate(${targetDegree}deg)`;
+
+            setTimeout(() => {
+                launchGoldConfetti();
+                popup.classList.add('active');
+                setTimeout(() => {
+                    window.location.href = "https://www.ttv79.com/";
+                }, 3000);
+            }, 7250);
+        });
+
+        // 6. Thông báo người chơi trúng thưởng thời gian thực
+        const players = [
+            { name: 'Nguyễn H***', init: 'NH', text: 'vừa quay trúng Code 58K' },
+            { name: 'Trần V***', init: 'TV', text: 'vừa nhận thưởng tân thủ 276K' },
+            { name: 'Lê T***', init: 'LT', text: 'vừa đăng ký & kích hoạt VIP V79' },
+            { name: 'Phạm Q***', init: 'PQ', text: 'vừa quay trúng Code 58K' },
+            { name: 'Vũ Đức***', init: 'VĐ', text: 'vừa nhận ưu đãi độc quyền V79' }
+        ];
+        const toastBox = document.getElementById('toastBox');
+
+        setInterval(() => {
+            if (mainPhase.style.opacity !== '1') return;
+            const p = players[Math.floor(Math.random() * players.length)];
+            const toast = document.createElement('div');
+            toast.className = 'toast';
+            toast.innerHTML = `
+                <div class="toast-avatar">${p.init}</div>
+                <div><span>${p.name}</span> ${p.text}</div>
+            `;
+            toastBox.appendChild(toast);
+            setTimeout(() => toast.classList.add('show'), 80);
+            setTimeout(() => {
+                toast.classList.remove('show');
+                setTimeout(() => toast.remove(), 400);
+            }, 3200);
+        }, 4200);
+    </script>
+</body>
+</html>
